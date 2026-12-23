@@ -73,7 +73,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 57674340, guid: 3e98cc052841712429762d7bdb66b191, type: 3}
+  m_Sprite: {fileID: -871830117, guid: 78a5e25f9943650458d02a71b1851e0a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -97,6 +97,7 @@ GameObject:
   - component: {fileID: 2012063655566795992}
   - component: {fileID: 5661599873851137461}
   - component: {fileID: 4942488069489372248}
+  - component: {fileID: 7352009967884291091}
   m_Layer: 0
   m_Name: Doll_3
   m_TagString: Untagged
@@ -161,7 +162,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -424518685, guid: f67841cf3b589034c9211844f12a1c10, type: 3}
+  m_Sprite: {fileID: -1701933690, guid: c6b6b5621389c82458afa36232748f4e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -184,6 +185,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2a37fac451bc8e4297c0e7b6d4ed5d2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  moveSpeed: 8
+  arriveDistance: 0.1
 --- !u!114 &5661599873851137461
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -218,3 +221,24 @@ MonoBehaviour:
   baseDimAlpha: 0.35
   baseDimTime: 0.15
   baseRestoreTime: 0.2
+--- !u!95 &7352009967884291091
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3525727435012007187}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: ff89fd75b52f9614fba95fbcae62c111, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
